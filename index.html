@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>علي الأنصاري | للثقافة والتكنولوجيا</title>
+    <!-- Modern Arabic Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@200..1000&family=Reem+Kufi:wght@400..700&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS for grid foundation -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                gold: '#E7C547',     
+                navy: '#1A232E',     
+                blue: '#8BA8C7',     
+                light: '#F8F9FA',    
+                teal: '#004d4d',     
+                yellow: '#FDCB01',
+                emerald: '#0D5C46',   // New: Sophisticated Green
+                burgundy: '#630D16',  // New: Rich Red
+                sunset: '#D97706',    // New: Deep Amber
+                amethyst: '#5B21B6',  // New: Royal Purple
+                lightGold: 'rgba(231, 197, 71, 0.15)',
+                goldMuted: '#C29D26'
+              }
+            },
+            fontFamily: {
+              amiri: ['Amiri', 'serif'],
+              cairo: ['Cairo', 'sans-serif'],
+              reem: ['Reem Kufi', 'sans-serif'],
+            },
+            boxShadow: {
+              'premium': '0 25px 50px -12px rgba(0, 0, 0, 0.25)',
+              'gold-glow': '0 0 20px rgba(231, 197, 71, 0.3)',
+              'emerald-glow': '0 0 20px rgba(13, 92, 70, 0.3)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --brand-gold: #E7C547;
+        --brand-navy: #1A232E;
+        --brand-blue: #8BA8C7;
+        --brand-emerald: #0D5C46;
+        --brand-burgundy: #630D16;
+      }
+      body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #F8F9FA;
+        color: #1A232E;
+        margin: 0;
+        overflow-x: hidden;
+      }
+      .bg-paper-texture {
+        background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+      }
+      .hero-vignette {
+        background: radial-gradient(circle at center, rgba(26,35,46,0.2) 0%, rgba(26,35,46,0.9) 100%);
+      }
+      .vertical-text {
+        writing-mode: vertical-rl;
+        text-orientation: mixed;
+      }
+      .font-serif-literary {
+        font-family: 'Amiri', serif;
+      }
+      .book-drop-shadow {
+        filter: drop-shadow(15px 25px 35px rgba(0,0,0,0.4));
+      }
+      .nav-glass {
+        background: rgba(26, 35, 46, 0.85);
+        backdrop-filter: blur(12px);
+      }
+      
+      /* Colorful Gradients */
+      .grad-emerald { background: linear-gradient(135deg, #0D5C46 0%, #1A232E 100%); }
+      .grad-burgundy { background: linear-gradient(135deg, #630D16 0%, #1A232E 100%); }
+      .grad-sunset { background: linear-gradient(135deg, #D97706 0%, #E7C547 100%); }
+      .grad-premium { background: linear-gradient(135deg, #1A232E 0%, #0D151C 100%); }
+
+      @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+      }
+      .animate-float {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      @keyframes slideInRight {
+        from { opacity: 0; transform: translateX(30px); }
+        to { opacity: 1; transform: translateX(0); }
+      }
+      .animate-slide-in {
+        animation: slideInRight 0.8s ease-out forwards;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
